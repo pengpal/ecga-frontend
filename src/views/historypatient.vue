@@ -5,7 +5,7 @@
         <b-button
           class="button column is-half container is-max-desktop"
           @click="isActive = true"
-          >นางสาว ธิดาพร ตัวอย่าง</b-button
+          >นางสาว เอวาริณ ตัวอย่าง</b-button
         >
         <b-modal v-model="isActive">
           <form class="card">
