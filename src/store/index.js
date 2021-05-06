@@ -43,6 +43,15 @@ export default new Vuex.Store({
       n_lname: "",
       username: ""
     },
+    updateNurse: {
+      id: "",
+      n_fname: "",
+      n_lname: "",
+      username: "",
+      old_password: "",
+      new_password: "",
+      confirm_password: ""
+    },
     user: "",
     result_id: null,
     in_search: "",
@@ -53,7 +62,7 @@ export default new Vuex.Store({
   },
   mutations: {
     setCheckForm(state, payload) {
-      state.checkForm = payload
+      state.checkForm = payload;
     },
     setState(state, { name, value }) {
       state[name] = value;
@@ -78,6 +87,20 @@ export default new Vuex.Store({
         n_fname: "",
         n_lname: "",
         username: ""
+      };
+    },
+    setUpdateNurse(state, payload) {
+      state.updateNurse = payload;
+    },
+    resetUpdateNurse(state) {
+      state.updateNurse = {
+        id: "",
+        n_fname: "",
+        n_lname: "",
+        username: "",
+        old_password: "",
+        new_password: "",
+        confirm_password: ""
       };
     },
     setResultId(state, payload) {
@@ -150,7 +173,7 @@ export default new Vuex.Store({
       target.u_id = payload.UserId;
     },
     setFormFinish(state, payload) {
-      state.formFinish = payload
+      state.formFinish = payload;
     }
   },
   actions: {
@@ -204,6 +227,22 @@ export default new Vuex.Store({
         .then(res => {
           console.log(res);
           commit("resetCreateNurse");
+          return Promise.resolve();
+        })
+        .catch(e => {
+          console.log(e.response.data);
+          return Promise.reject(e.response.data);
+        });
+    },
+    updateNurse({ state, commit }) {
+      return Vue.axios
+        .put(
+          `http://localhost:3000/api/nurse/${state.who_login.n_id}`,
+          state.updateNurse
+        )
+        .then(res => {
+          console.log(res);
+          commit("resetUpdateNurse");
           return Promise.resolve();
         })
         .catch(e => {
@@ -291,13 +330,13 @@ export default new Vuex.Store({
         });
     },
     getUserById({ state, commit }) {
-      Vue.axios
+      return Vue.axios
         .get(`http://localhost:3000/api/users/${state.UserId}`)
         .then(user => {
           console.log(user);
           commit("setUserFromUId", user.data[0]);
         });
-    },
+    }
   },
   modules: {}
 });
