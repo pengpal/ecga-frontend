@@ -219,7 +219,7 @@ import {
   minLength,
   integer,
   minValue,
-  decimal
+  decimal,
 } from "vuelidate/lib/validators";
 
 function onlyString(value) {
@@ -232,7 +232,7 @@ function onlyString(value) {
 export default {
   components: {
     Sidebar,
-    forUsers
+    forUsers,
   },
   name: "CreateAccUsers",
   data() {
@@ -245,8 +245,8 @@ export default {
         weight: 70,
         height: 171.5,
         waistline: 35,
-        fall_history: 2
-      }
+        fall_history: 2,
+      },
     };
   },
   validations: {
@@ -254,20 +254,20 @@ export default {
       u_fname: {
         required,
         onlyString,
-        minLength: minLength(2)
+        minLength: minLength(2),
       },
       u_lname: {
         required,
         onlyString,
-        minLength: minLength(2)
+        minLength: minLength(2),
       },
       date_of_birth: { required },
       gender: { required },
       weight: { required, decimal, minValue: minValue(0) },
       height: { required, decimal, minValue: minValue(0) },
       waistline: { required, decimal, minValue: minValue(0) },
-      fall_history: { required, integer, minValue: minValue(0) }
-    }
+      fall_history: { required, integer, minValue: minValue(0) },
+    },
   },
   computed: {
     calBMI() {
@@ -279,7 +279,7 @@ export default {
       } else {
         return "0";
       }
-    }
+    },
   },
   methods: {
     ...mapMutations(["setCreateUsers"]),
@@ -297,14 +297,14 @@ export default {
         // alert("complete");
         this.createUsers()
           .then(() => {
-            this.$router.push({ name: "PatientList" });
+            this.$router.push({ name: "startpage" });
           })
-          .catch(e => {
+          .catch((e) => {
             console.log(e.details);
             if (Array.isArray(e.details)) {
               console.log("yes");
               let err = "";
-              e.details.forEach(e => {
+              e.details.forEach((e) => {
                 err += " " + e.message;
               });
               alert(err);
@@ -317,7 +317,7 @@ export default {
       } else {
         alert("โปรดกรอกข้อมูลให้ถูกต้องทุกช่อง");
       }
-    }
+    },
   },
   watch: {
     form: {
@@ -328,9 +328,9 @@ export default {
       handler(val) {
         this.debounceInput(val);
         console.log("The form has changed!");
-      }
-    }
-  }
+      },
+    },
+  },
 };
 </script>
 <style>

@@ -23,7 +23,7 @@ export default new Vuex.Store({
       n_lname: "",
       username: "",
       password: "",
-      confirm_password: ""
+      confirm_password: "",
     },
     createUsers: {
       u_fname: "",
@@ -35,18 +35,18 @@ export default new Vuex.Store({
       bmi: 0,
       waistline: 0,
       fall_history: 0,
-      n_id: null
+      n_id: null,
     },
     login: {
       username: "",
-      password: ""
+      password: "",
     },
     who_login: {
       n_id: 0,
       ID: "",
       n_fname: "",
       n_lname: "",
-      username: ""
+      username: "",
     },
     updateNurse: {
       id: "",
@@ -55,7 +55,7 @@ export default new Vuex.Store({
       username: "",
       old_password: "",
       new_password: "",
-      confirm_password: ""
+      confirm_password: "",
     },
     user: "",
     result_id: null,
@@ -76,7 +76,7 @@ export default new Vuex.Store({
     UIA: "",
     SLEEP: "",
     KNEE: "",
-    OSTA: ""
+    OSTA: "",
   },
   mutations: {
     resetKeepAns(state) {
@@ -99,7 +99,7 @@ export default new Vuex.Store({
     resetLogin(state) {
       state.login = {
         username: "",
-        password: ""
+        password: "",
       };
     },
     setWhoLogin(state, payload) {
@@ -111,7 +111,7 @@ export default new Vuex.Store({
         ID: "",
         n_fname: "",
         n_lname: "",
-        username: ""
+        username: "",
       };
     },
     setUpdateNurse(state, payload) {
@@ -125,7 +125,7 @@ export default new Vuex.Store({
         username: "",
         old_password: "",
         new_password: "",
-        confirm_password: ""
+        confirm_password: "",
       };
     },
     setResultId(state, payload) {
@@ -160,7 +160,7 @@ export default new Vuex.Store({
         n_lname: "",
         username: "",
         password: "",
-        confirm_password: ""
+        confirm_password: "",
       };
     },
     setCreateUsers(state, payload) {
@@ -177,7 +177,7 @@ export default new Vuex.Store({
         bmi: 0,
         waistline: 0,
         fall_history: 0,
-        n_id: null
+        n_id: null,
       };
     },
     setUserId(state, payload) {
@@ -191,7 +191,7 @@ export default new Vuex.Store({
       let idd = payload.id;
       // console.log(payload);
       // console.log(idd);
-      let target = state.keep_ans.find(e => e.ques_id === idd);
+      let target = state.keep_ans.find((e) => e.ques_id === idd);
       // console.log(target);
       target.ans_value = payload.value;
       target.ans_title = payload.title;
@@ -254,7 +254,7 @@ export default new Vuex.Store({
     setOSTA(state, payload) {
       state.OSTA = payload;
       console.log(payload);
-    }
+    },
   },
   actions: {
     resetAns({ commit }) {
@@ -264,7 +264,7 @@ export default new Vuex.Store({
       // console.log(state.login);
       return Vue.axios
         .post(`http://localhost:3000/api/login`, state.login)
-        .then(res => {
+        .then((res) => {
           console.log(res);
           const token = res.data.token;
           localStorage.setItem("token", token);
@@ -272,7 +272,7 @@ export default new Vuex.Store({
           commit("resetLogin");
           return Promise.resolve();
         })
-        .catch(e => {
+        .catch((e) => {
           console.log(e.response.data);
           return Promise.reject(e.response.data);
         });
@@ -281,9 +281,9 @@ export default new Vuex.Store({
       const token = localStorage.getItem("token");
       return Vue.axios
         .get(`http://localhost:3000/api/login/user/me`, {
-          headers: { Authorization: "Bearer " + token }
+          headers: { Authorization: "Bearer " + token },
         })
-        .then(res => {
+        .then((res) => {
           console.log("whologin", res.data);
           commit("setWhoLogin", res.data);
         });
@@ -291,13 +291,13 @@ export default new Vuex.Store({
     createLogout({ state, commit }) {
       return Vue.axios
         .delete(`http://localhost:3000/api/login/${state.who_login.n_id}`)
-        .then(res => {
+        .then((res) => {
           console.log(res);
           localStorage.removeItem("token");
           commit("resetWhoLogin");
           return Promise.resolve();
         })
-        .catch(e => {
+        .catch((e) => {
           console.log(e.response.data);
           return Promise.reject(e.response.data);
         });
@@ -307,12 +307,12 @@ export default new Vuex.Store({
       console.log(state.createNurse);
       return Vue.axios
         .post(`http://localhost:3000/api/nurse`, state.createNurse)
-        .then(res => {
+        .then((res) => {
           console.log(res);
           commit("resetCreateNurse");
           return Promise.resolve();
         })
-        .catch(e => {
+        .catch((e) => {
           console.log(e.response.data);
           return Promise.reject(e.response.data);
         });
@@ -323,17 +323,17 @@ export default new Vuex.Store({
           `http://localhost:3000/api/nurse/${state.who_login.n_id}`,
           state.updateNurse
         )
-        .then(res => {
+        .then((res) => {
           console.log(res);
           commit("resetUpdateNurse");
           return Promise.resolve();
         })
-        .catch(e => {
+        .catch((e) => {
           console.log(e.response.data);
           return Promise.reject(e.response.data);
         });
     },
-    createUsers({ state, commit }) {
+    createUsers({ state, commit, dispatch }) {
       let year = new Date(state.createUsers.date_of_birth).getFullYear();
       let month = new Date(state.createUsers.date_of_birth).getMonth() + 1;
       let date = new Date(state.createUsers.date_of_birth).getDate();
@@ -346,12 +346,13 @@ export default new Vuex.Store({
       console.log(state.createUsers);
       return Vue.axios
         .post(`http://localhost:3000/api/users`, state.createUsers)
-        .then(res => {
+        .then((res) => {
           console.log(res);
+          dispatch("getLastUser");
           commit("resetCreateUsers");
           return Promise.resolve();
         })
-        .catch(e => {
+        .catch((e) => {
           console.log(e.response.data);
           return Promise.reject(e.response.data);
         });
@@ -360,7 +361,7 @@ export default new Vuex.Store({
       // console.log("in action", state.UserId);
       return Vue.axios
         .get(`http://localhost:3000/api/result/user/${state.UserId}`)
-        .then(result => {
+        .then((result) => {
           commit("setAllResult", result.data);
           console.log(result.data);
           return Promise.resolve();
@@ -370,7 +371,7 @@ export default new Vuex.Store({
       // console.log("result _id", state.result_id);
       return Vue.axios
         .get(`http://localhost:3000/api/ans/${state.result_id}`)
-        .then(ans => {
+        .then((ans) => {
           console.log(ans.data.ans);
           commit("setUserFromAns", ans.data.user);
           commit("setAllAns", ans.data.ans);
@@ -383,39 +384,39 @@ export default new Vuex.Store({
       Vue.axios
         .get(`http://localhost:3000/api/users`, {
           params: {
-            search: state.in_search
-          }
+            search: state.in_search,
+          },
         })
-        .then(data => {
+        .then((data) => {
           commit("setU_Data", data.data);
         });
     },
     editUser({ state, commit }, payload) {
       return Vue.axios
         .put(`http://localhost:3000/api/users/${state.UserId}`, payload)
-        .then(res => {
+        .then((res) => {
           commit("resetUserId");
           return Promise.resolve(res);
         })
-        .catch(err => {
+        .catch((err) => {
           return Promise.reject(err);
         });
     },
     deleteUser({ state, commit }) {
       return Vue.axios
         .delete(`http://localhost:3000/api/users/${state.UserId}`)
-        .then(res => {
+        .then((res) => {
           commit("resetUserId");
           return Promise.resolve(res);
         })
-        .catch(err => {
+        .catch((err) => {
           return Promise.reject(err);
         });
     },
     getUserById({ state, commit }) {
       return Vue.axios
         .get(`http://localhost:3000/api/users/${state.UserId}`)
-        .then(user => {
+        .then((user) => {
           console.log(user);
           commit("setUserFromUId", user.data[0]);
         });
@@ -437,29 +438,41 @@ export default new Vuex.Store({
             UIA: state.UIA,
             SLEEP: state.SLEEP,
             KNEE: state.KNEE,
-            OSTA: state.OSTA
+            OSTA: state.OSTA,
           },
-          u_id: state.UserId
+          u_id: state.UserId,
         })
-        .then(res => {
+        .then((res) => {
           dispatch("submitAns");
           commit("resetCheckForm");
           return Promise.resolve(res);
         })
-        .catch(err => {
+        .catch((err) => {
           return Promise.reject(err);
         });
     },
     submitAns({ state }) {
       return Vue.axios
         .post(`http://localhost:3000/api/ans/`, state.keep_ans)
-        .then(res => {
+        .then((res) => {
           return Promise.resolve(res);
         })
-        .catch(err => {
+        .catch((err) => {
           return Promise.reject(err);
         });
-    }
+    },
+    getLastUser({ commit }) {
+      return Vue.axios
+        .get(`http://localhost:3000/api/users/last`)
+        .then((res) => {
+          console.log(res);
+          commit("setUserId", res.data[0].u_id);
+          return Promise.resolve(res);
+        })
+        .catch((err) => {
+          return Promise.reject(err);
+        });
+    },
   },
-  modules: {}
+  modules: {},
 });
