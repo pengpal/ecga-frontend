@@ -2,7 +2,7 @@
 
 A web app that helps nurses assess the health of older patients. It has 13 Thai assessment forms, covering areas such as nutrition, fall risk, memory, mood and sleep. We built it in 2021 as a student project with Vue 2 and Buefy.
 
-The API is in [ECGA-back-end](https://github.com/pengpal/ECGA-back-end).
+The API is in [ecga-backend](https://github.com/pengpal/ecga-backend).
 
 > This is a student project and is not meant for real medical use. The patient names in the sample data are made up.
 
@@ -18,8 +18,8 @@ The API is in [ECGA-back-end](https://github.com/pengpal/ECGA-back-end).
 I checked that it installs and builds with Node.js 16 and npm 6. Start the back end first, because the app expects it at `http://localhost:3000`.
 
 ```sh
-git clone https://github.com/pengpal/ECGA-front-end.git
-cd ECGA-front-end
+git clone https://github.com/pengpal/ecga-frontend.git
+cd ecga-frontend
 npx npm@6 ci
 npm run serve
 ```
