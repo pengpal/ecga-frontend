@@ -54,7 +54,7 @@ The patient list shows who has been assessed this year and who is due again.
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@fordntp](https://github.com/fordntp) and other classmates
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@Pando5](https://github.com/Pando5), [@fordntp](https://github.com/fordntp)
 
 <br>
 
