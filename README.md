@@ -30,4 +30,4 @@ Vue 2, Vuex, Vue Router, Buefy, Vuelidate and Axios.
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@cchulalak](https://github.com/cchulalak), [@fordntp](https://github.com/fordntp) and other classmates.
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@fordntp](https://github.com/fordntp) and other classmates.
