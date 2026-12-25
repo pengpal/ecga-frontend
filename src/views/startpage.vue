@@ -21,7 +21,7 @@
                 <p>ประเมินโดย : พยาบาล {{ user.n_fname }} {{ user.n_lname }}</p>
                 <p>
                   วันที่ประเมิน : {{ new Date(user.service_date).getDate() }}/{{
-                    new Date(user.service_date).getMonth()
+                    new Date(user.service_date).getMonth() + 1
                   }}/{{ new Date(user.service_date).getFullYear() }}
                 </p>
               </div>

@@ -363,7 +363,7 @@
               <router-link
                 class="card-footer-item"
                 to="/forms/form10"
-                @click="Finish()"
+                @click.native="Finish()"
               >
                 <p style="color: #047857">
                   ทำแบบประเมินถัดไป

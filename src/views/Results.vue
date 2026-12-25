@@ -26,7 +26,7 @@
                     {{ result_now ? result_now.n_lname : "" }} <br />
                     วันที่ประเมิน :
                     {{ new Date(result_now.result_date).getDate() }}/{{
-                      new Date(result_now.result_date).getMonth()
+                      new Date(result_now.result_date).getMonth() + 1
                     }}/{{ new Date(result_now.result_date).getFullYear() }}
                     <br />
                     ผลการทำแบบประเมินทั้งหมด
