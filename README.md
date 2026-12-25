@@ -1,14 +1,22 @@
+<div align="center">
+
+<img src="icon.svg" alt="" width="112">
+
 # E-CGA frontend
+
+A web app that helps nurses assess the health of older patients.
 
 `Vue 2` `Vuex` `Vue Router` `Buefy` `Axios`
 
-A web app that helps nurses assess the health of older patients. It has 13 Thai assessment forms, covering areas such as nutrition, fall risk, memory, mood and sleep. We built it in 2021 as a student project.
-
 [Backend](https://github.com/pengpal/ecga-backend) · [Version 2](https://github.com/pengpal/ecga-v2-frontend)
 
-> This is a student project and is not meant for real medical use. The patient names in the sample data are made up.
+</div>
 
 <img src="preview.png" alt="The nutrition form in Thai, with three questions answered" width="100%">
+
+It has 13 Thai assessment forms, covering areas such as nutrition, fall risk, memory, mood and sleep. We built it in 2021 as a student project.
+
+> This is a student project and is not meant for real medical use. The patient names in the sample data are made up.
 
 ## Quick start
 
