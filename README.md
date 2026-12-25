@@ -8,7 +8,7 @@ A web app that helps nurses assess the health of older patients.
 
 `Vue 2` `Vuex` `Vue Router` `Buefy` `Axios`
 
-[Backend](https://github.com/pengpal/ecga-backend) · [Version 2](https://github.com/pengpal/ecga-v2-frontend)
+[Try the demo](https://pengpal.github.io/ecga-frontend/) · [Backend](https://github.com/pengpal/ecga-backend) · [Version 2](https://github.com/pengpal/ecga-v2-frontend)
 
 </div>
 
