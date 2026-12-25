@@ -1,0 +1,1768 @@
+{
+ "loggedIn": 1,
+ "nurses": [
+  {
+   "n_id": 1,
+   "ID": "ว00000000001",
+   "n_fname": "เดโม",
+   "n_lname": "ทดลอง",
+   "username": "nurse",
+   "password": "demo123"
+  }
+ ],
+ "users": [
+  {
+   "u_id": 1,
+   "HN": "000000001",
+   "u_fname": "สมศรี",
+   "u_lname": "ใจเย็น",
+   "gender": "Female",
+   "date_of_birth": "1948-03-14",
+   "weight": "52",
+   "height": "154",
+   "bmi": "21.93",
+   "waistline": "78",
+   "fall_history": 0,
+   "n_id": 1,
+   "service_days_ago": 380
+  },
+  {
+   "u_id": 2,
+   "HN": "000000002",
+   "u_fname": "บุญมี",
+   "u_lname": "ทองสุข",
+   "gender": "Male",
+   "date_of_birth": "1951-11-02",
+   "weight": "64",
+   "height": "166",
+   "bmi": "23.23",
+   "waistline": "88",
+   "fall_history": 1,
+   "n_id": 1,
+   "service_days_ago": 200
+  },
+  {
+   "u_id": 3,
+   "HN": "000000003",
+   "u_fname": "มาลี",
+   "u_lname": "แสงดาว",
+   "gender": "Female",
+   "date_of_birth": "1944-07-25",
+   "weight": "47",
+   "height": "150",
+   "bmi": "20.89",
+   "waistline": "74",
+   "fall_history": 2,
+   "n_id": 1,
+   "service_days_ago": 150
+  },
+  {
+   "u_id": 4,
+   "HN": "000000004",
+   "u_fname": "ประเสริฐ",
+   "u_lname": "วงศ์ดี",
+   "gender": "Male",
+   "date_of_birth": "1955-01-19",
+   "weight": "71",
+   "height": "170",
+   "bmi": "24.57",
+   "waistline": "92",
+   "fall_history": 0,
+   "n_id": 1,
+   "service_days_ago": 60
+  },
+  {
+   "u_id": 5,
+   "HN": "000000005",
+   "u_fname": "ลำดวน",
+   "u_lname": "เย็นใจ",
+   "gender": "Female",
+   "date_of_birth": "1950-09-08",
+   "weight": "58",
+   "height": "156",
+   "bmi": "23.83",
+   "waistline": "83",
+   "fall_history": 1,
+   "n_id": 1,
+   "service_days_ago": 3
+  }
+ ],
+ "results": [
+  {
+   "result_id": 1,
+   "u_id": 1,
+   "result": {
+    "MNA": "ได้คะแนน 2 คะแนน มีภาวะขาดสารอาหาร",
+    "OCA": "ฟันผิดปกติ",
+    "FallRisk": "ได้คะแนน 9 คะแนน มีความเสี่ยงที่จะหกล้มปานกลาง",
+    "TUGT": "ใช้เวลาในการเดิน 0 นาที 12 วินาที  และ ยืนได้ 0 นาที 12 วินาที  ไม่มีความเสี่ยงต่อภาวะหกล้ม",
+    "EYES": "ตาข้างซ้ายมัวคล้ายหมอกบัง",
+    "TGDS15": "ได้คะแนน 4 คะแนน",
+    "IQCODE": "ได้คะแนน 4.625 คะแนน ผู้สูงอายุน่าจะมีภาวะสมองเสื่อม",
+    "MMSE": "เป็นผู้สงสัยว่ามีภาวะสมองเสื่อม",
+    "LTTA": "ได้คะแนน 12 คะแนน ไม่ต้องดูแลระยะยาว และสนับสนุนการส่งเสริมสุขภาพ",
+    "UIA": "มีการกลั้นปัสสาวะไม่อยู่ในระดับรุนแรงปานกลาง",
+    "SLEEP": "มีปัญหาการนอนหลับ ผู้สูงอายุมีอาการง่วง อ่อนเพลีย ตอนกลางวัน โปรดส่งต่อให้แพทย์เพื่อทำการตรวจวินิจฉัยเพื่อยืนยันผล",
+    "KNEE": "มีโอกาสที่จะเป็นโรคข้อเข่าเสื่อม ส่งต่อแพทย์ตรวจวินิจฉัยเพื่อยืนยันผลและทำการรักษา",
+    "OSTA": "ค่าที่คำนวณได้เท่ากับ -5.20 มี ความเสี่ยงสูงต่อโรคกระดูกพรุน ถ้าเอกซเรย์ TL - spine พบ Osteopenia ไม่สามารถส่งตรวจความหนาแน่นของกระดูกด้วยเครื่อง DXA ได้ อาจพิจารณาให้การรักษา"
+   },
+   "days_ago": 380
+  },
+  {
+   "result_id": 2,
+   "u_id": 4,
+   "result": {
+    "MNA": "ได้คะแนน 2 คะแนน มีภาวะขาดสารอาหาร",
+    "OCA": "ไม่มีความผิดปกติด้านสุขภาพช่องปาก",
+    "FallRisk": "ได้คะแนน 4 คะแนน มีความเสี่ยงที่จะหกล้ม ให้ทำการทดสอบ stan test",
+    "TUGT": "ใช้เวลาในการเดิน 0 นาที 12 วินาที  และ ยืนได้ 0 นาที 12 วินาที  ไม่มีความเสี่ยงต่อภาวะหกล้ม",
+    "EYES": "ตาข้างซ้ายมัวคล้ายหมอกบัง",
+    "TGDS15": "ได้คะแนน 5 คะแนน",
+    "IQCODE": "ได้คะแนน 4.75 คะแนน ผู้สูงอายุน่าจะมีภาวะสมองเสื่อม",
+    "MMSE": "เป็นผู้สงสัยว่ามีภาวะสมองเสื่อม",
+    "LTTA": "ได้คะแนน 8 คะแนน ไม่ต้องดูแลระยะยาว และสนับสนุนการส่งเสริมสุขภาพ",
+    "UIA": "มีการกลั้นปัสสาวะไม่อยู่ในระดับรุนแรงน้อย",
+    "SLEEP": "ไม่มีปัญหาการนอนหลับ",
+    "KNEE": "ไม่มีความเสี่ยงที่จะเป็นโรคข้อเข่าเสื่อม",
+    "OSTA": "ค่าที่คำนวณได้เท่ากับ 0.00 มี ความเสี่ยงต่ำต่อโรคกระดูกพรุน ยังไม่จำเป็นต้องตรวจความหนาแน่นกระดูก"
+   },
+   "days_ago": 60
+  }
+ ],
+ "answers": {
+  "1": [
+   {
+    "ques_id": 1,
+    "ans_title": "ความอยากอาหารลดลงอย่างมาก",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 2,
+    "ans_title": "น้ำหนักลดลงมากกว่า 3 กิโลกรัม",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 3,
+    "ans_title": "ลุกจากเตียงหรือรถเข็นได้บ้าง แต่ไม่สามารถไปข้างนอกได้เอง",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 4,
+    "ans_title": "มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 5,
+    "ans_title": "ความจำเสื่อม หรือ ซึมเศร้ารุนแรง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 6,
+    "ans_title": "BMI ตั้งแต่ 19 แต่น้อยกว่า 21",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 7,
+    "ans_title": "ไม่ได้ใช้แปรงสีฟัน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 8,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 9,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 10,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 11,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 12,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 13,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 14,
+    "ans_title": "ผิดปกติ",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 15,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 16,
+    "ans_title": "จำเป็น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 17,
+    "ans_title": "ไม่เคย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 18,
+    "ans_title": "ต้องการ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 19,
+    "ans_title": "20-59 ปี",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 20,
+    "ans_title": "ไม่หกล้มในปีก่อน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 21,
+    "ans_title": "ยืนและหมุนตัวได้ด้วยการช่วยเหลือจากผู้อื่น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 22,
+    "ans_title": "รู้สถานที่ บุคคล",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 23,
+    "ans_title": "อาหารเพียงพอ การนอนหลับผิดปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 24,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 25,
+    "ans_title": "มีปัญหาการพูดแต่เข้าใจภาษาดี",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 26,
+    "ans_title": "ไม่มียาที่มีผล",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 27,
+    "ans_title": "ไม่มีปัญหา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 28,
+    "ans_title": "ปัสสาวะบ่อย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 29,
+    "ans_title": "เดินได้ 0 นาที 12 วินาที",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 30,
+    "ans_title": "ไม่มั่นคง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 31,
+    "ans_title": "ปกติ",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 32,
+    "ans_title": "ไม่มั่นใจ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 33,
+    "ans_title": "ไม้เท้า",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 34,
+    "ans_title": "เหมาะสม",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 35,
+    "ans_title": "บางครั้ง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 36,
+    "ans_title": "ไม่เหมาะสม",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 37,
+    "ans_title": "ยืนได้ 0 นาที 12 วินาที",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 38,
+    "ans_title": "ไม่มั่นคง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 39,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 40,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 41,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 42,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 43,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 44,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 45,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 46,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 47,
+    "ans_title": "ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 48,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 49,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 50,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 51,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 52,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 53,
+    "ans_title": "ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 54,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 55,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 56,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 57,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 58,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 59,
+    "ans_title": "ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 60,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 61,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 62,
+    "ans_title": "ผู้ดูแลประจำ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 63,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 64,
+    "ans_title": "แย่ลงเล็กน้อย",
+    "ans_value": 4
+   },
+   {
+    "ques_id": 65,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 66,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 67,
+    "ans_title": "แย่ลงเล็กน้อย",
+    "ans_value": 4
+   },
+   {
+    "ques_id": 68,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 69,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 70,
+    "ans_title": "แย่ลงเล็กน้อย",
+    "ans_value": 4
+   },
+   {
+    "ques_id": 71,
+    "ans_title": "ไม่สามารถอ่านออกเขียนได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 72,
+    "ans_title": "ถูกต้อง",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 73,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 74,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 75,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 76,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 77,
+    "ans_title": "โรงพยาบาล",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 78,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 79,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 80,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 81,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 82,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 83,
+    "ans_title": "ไม่ถูกต้อง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 84,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 85,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 86,
+    "ans_title": "ได้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 87,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 88,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 89,
+    "ans_title": "ได้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 90,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 91,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 92,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 93,
+    "ans_title": "ได้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 94,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 95,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 96,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 97,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 98,
+    "ans_title": "ได้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 99,
+    "ans_title": "อยู่คนเดียว หรือ ไม่มีคนดูแลเมื่อเจ็บป่วย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 100,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 101,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 102,
+    "ans_title": "ชัดเจนโดยไม่ต้องใส่แว่น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 103,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 104,
+    "ans_title": "ไม่มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 105,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 106,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 107,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 108,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 109,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 110,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 111,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 112,
+    "ans_title": "ทำได้ด้วยตัวเอง รวมใช้อุปกรณ์ช่วย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 113,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 114,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 115,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 116,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 117,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 118,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 119,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 120,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 121,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 122,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 123,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 124,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 125,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 126,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 127,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 128,
+    "ans_title": "ไม่เกิน 6 เดือน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 129,
+    "ans_title": "ไม่มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 130,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 131,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 132,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 133,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 134,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 135,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 136,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 137,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 138,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 139,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 140,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 141,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 142,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 143,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 144,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 145,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 146,
+    "ans_title": "ปานกลาง (ชุ่มกางเกงในหรือครึ่งถึง 2 ช้อนโต๊ะ)",
+    "ans_value": 2
+   },
+   {
+    "ques_id": 147,
+    "ans_title": "เล็กน้อย / เดือนละครั้ง หรือน้อยกว่านี้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 148,
+    "ans_title": "รุนแรงเล็กน้อย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 149,
+    "ans_title": "ไม่มีปัญหา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 150,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 151,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 152,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 153,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 154,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 155,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 156,
+    "ans_title": "12",
+    "ans_value": 12
+   },
+   {
+    "ques_id": 157,
+    "ans_title": "มี",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 158,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 159,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 160,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 161,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 162,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 163,
+    "ans_title": "-5.20",
+    "ans_value": -1
+   }
+  ],
+  "2": [
+   {
+    "ques_id": 1,
+    "ans_title": "ความอยากอาหารลดลงอย่างมาก",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 2,
+    "ans_title": "ไม่ทราบ",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 3,
+    "ans_title": "นอนบนเตียง หรือ ต้องอาศัยรถเข็นตลอดเวลา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 4,
+    "ans_title": "มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 5,
+    "ans_title": "ความจำเสื่อม หรือ ซึมเศร้ารุนแรง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 6,
+    "ans_title": "BMI ตั้งแต่ 19 แต่น้อยกว่า 21",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 7,
+    "ans_title": "ไม่ได้ใช้แปรงสีฟัน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 8,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 9,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 10,
+    "ans_title": "ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 11,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 12,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 13,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 14,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 15,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 16,
+    "ans_title": "จำเป็น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 17,
+    "ans_title": "เคย",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 18,
+    "ans_title": "ต้องการ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 19,
+    "ans_title": "0-19 ปี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 20,
+    "ans_title": "ไม่หกล้มในปีก่อน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 21,
+    "ans_title": "ยืนและหมุนตัวได้ด้วยการช่วยเหลือจากผู้อื่น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 22,
+    "ans_title": "รู้สถานที่ บุคคล",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 23,
+    "ans_title": "อาหารเพียงพอ การนอนหลับผิดปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 24,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 25,
+    "ans_title": "ปกติ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 26,
+    "ans_title": "มียาระบบหัวใจและหลอดเลือดที่มีผล เช่น β-blocker ยาขับปัสสาวะ ยาลดความดันเลือด",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 27,
+    "ans_title": "ไม่มีปัญหา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 28,
+    "ans_title": "ไม่มีปัญหา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 29,
+    "ans_title": "เดินได้ 0 นาที 12 วินาที",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 30,
+    "ans_title": "ไม่มั่นคง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 31,
+    "ans_title": "สั้น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 32,
+    "ans_title": "ไม่มั่นใจ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 33,
+    "ans_title": "ไม้เท้า",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 34,
+    "ans_title": "ไม่เหมาะสม",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 35,
+    "ans_title": "บางครั้ง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 36,
+    "ans_title": "ไม่เหมาะสม",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 37,
+    "ans_title": "ยืนได้ 0 นาที 12 วินาที",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 38,
+    "ans_title": "ไม่มั่นคง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 39,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 40,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 41,
+    "ans_title": "ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 42,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 43,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 44,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 45,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 46,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 47,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 48,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 49,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 50,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 51,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 52,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 53,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 54,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 55,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 56,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 57,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 58,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 59,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 60,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 61,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 62,
+    "ans_title": "ผู้ดูแลประจำ",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 63,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 64,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 65,
+    "ans_title": "แย่ลงเล็กน้อย",
+    "ans_value": 4
+   },
+   {
+    "ques_id": 66,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 67,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 68,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 69,
+    "ans_title": "แย่ลงเล็กน้อย",
+    "ans_value": 4
+   },
+   {
+    "ques_id": 70,
+    "ans_title": "แย่ลงมาก",
+    "ans_value": 5
+   },
+   {
+    "ques_id": 71,
+    "ans_title": "ไม่สามารถอ่านออกเขียนได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 72,
+    "ans_title": "ไม่ถูกต้อง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 73,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 74,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 75,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 76,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 77,
+    "ans_title": "โรงพยาบาล",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 78,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 79,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 80,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 81,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 82,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 83,
+    "ans_title": "ไม่ถูกต้อง",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 84,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 85,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 86,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 87,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 88,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 89,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 90,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 91,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 92,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 93,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 94,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 95,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 96,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 97,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 98,
+    "ans_title": "ไม่ได้",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 99,
+    "ans_title": "ไม่ได้อยู่คนเดียว หรือ มีคนดูแลเมื่อเจ็บป่วย",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 100,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 101,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 102,
+    "ans_title": "ชัดเจนโดยต้องใส่แว่น",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 103,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 104,
+    "ans_title": "ไม่มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 105,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 106,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 107,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 108,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 109,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 110,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 111,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 112,
+    "ans_title": "ทำได้ด้วยตัวเอง รวมใช้อุปกรณ์ช่วย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 113,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 114,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 115,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 116,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 117,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 118,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 119,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 120,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 121,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 122,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 123,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 124,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 125,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 126,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 127,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 128,
+    "ans_title": "ไม่เกิน 6 เดือน",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 129,
+    "ans_title": "ไม่มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 130,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 131,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 132,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 133,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 134,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 135,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 136,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 137,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 138,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 139,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 140,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 141,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 142,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 143,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 144,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 145,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 146,
+    "ans_title": "เล็กน้อย (ไม่กี่หยดหรือไม่เกินครึ่งช้อนโต๊ะ)",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 147,
+    "ans_title": "เล็กน้อย / เดือนละครั้ง หรือน้อยกว่านี้",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 148,
+    "ans_title": "รุนแรงเล็กน้อย",
+    "ans_value": 1
+   },
+   {
+    "ques_id": 149,
+    "ans_title": "ไม่มีปัญหา",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 150,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 151,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 152,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 153,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 154,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 155,
+    "ans_title": "",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 156,
+    "ans_title": "12",
+    "ans_value": 12
+   },
+   {
+    "ques_id": 157,
+    "ans_title": "ไม่มี",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 158,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 159,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 160,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 161,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 162,
+    "ans_title": "ไม่ใช่",
+    "ans_value": 0
+   },
+   {
+    "ques_id": 163,
+    "ans_title": "0.00",
+    "ans_value": -1
+   }
+  ]
+ }
+}

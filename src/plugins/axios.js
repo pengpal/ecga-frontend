@@ -17,4 +17,8 @@ instance.interceptors.request.use(
   }
 );
 
+if (process.env.VUE_APP_DEMO === "true") {
+  instance.defaults.adapter = require("@/demo/adapter").default;
+}
+
 export default instance;

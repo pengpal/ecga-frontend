@@ -273,6 +273,13 @@ const routes = [
   }
 ];
 
+if (process.env.VUE_APP_DEMO === "true") {
+  routes[0] = {
+    path: "/",
+    redirect: () => (localStorage.getItem("token") ? "/patientlist" : "/login")
+  };
+}
+
 const router = new VueRouter({
   mode: "history",
   base: process.env.BASE_URL,
